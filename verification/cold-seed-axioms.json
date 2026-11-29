@@ -1,0 +1,20 @@
+{
+ "0": "'WagonLeft.R00.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "1": "'WagonLeft.R01.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "2": "'WagonLeft.R02.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "3": "'WagonLeft.R03.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "4": "'WagonLeft.R04.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "5": "'WagonLeft.R05.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "6": "'WagonLeft.R06.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "7": "'WagonLeft.R07.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "8": "'WagonLeft.R08.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "9": "'WagonLeft.R09.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "10": "'WagonLeft.R10.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "11": "'WagonLeft.R11.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "12": "'WagonLeft.R12.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "13": "'WagonLeft.R13.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "14": "'WagonLeft.R14.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "15": "'WagonLeft.R15.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "16": "'WagonLeft.R16.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "17": "'WagonLeft.R17.seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

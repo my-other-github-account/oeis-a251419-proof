@@ -1,0 +1,12 @@
+import Left03Data
+namespace WagonLeft.R03
+open WagonLeft WagonProfiles WagonBoundary
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem b4_216 : rect (rowOK C 3 4) 216 8 512=true := by decide +kernel
+theorem b4_224 : rect (rowOK C 3 4) 224 8 512=true := by decide +kernel
+theorem b4_232 : rect (rowOK C 3 4) 232 8 512=true := by decide +kernel
+theorem b4_240 : rect (rowOK C 3 4) 240 8 512=true := by decide +kernel
+theorem b4_248 : rect (rowOK C 3 4) 248 8 512=true := by decide +kernel
+theorem b4_256 : rect (rowOK C 3 4) 256 8 512=true := by decide +kernel
+end WagonLeft.R03

@@ -1,0 +1,14 @@
+@WagonTheorem.ordinary : ∀ {n : ℕ},
+  14 ≤ n →
+    (∃ S, WagonTriangle.Ordinary S ∧ S.card = (n ^ 2 + 7 * n - 23) / 14) ∧
+      ∀ (S : Finset (WagonTriangle.Cell n)), WagonTriangle.Ordinary S → (n ^ 2 + 7 * n - 23) / 14 ≤ S.card
+WagonTheorem.formula : ∀ (n : ℕ), 14 ≤ n → WagonRoot.gamma n = (n ^ 2 + 7 * n - 23) / 14
+WagonTheorem.all_values : ∀ (n : ℕ), ↑(WagonRoot.gamma n) = WagonGF.value n
+WagonTheorem.generating_function : (mk fun n => ↑(WagonRoot.gamma n)) =
+  WagonTriangle.num X * (WagonTriangle.den X).invOfUnit (-1)
+'WagonLeft.all_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WagonTriangle.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A251Review.all_boards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A251Review.side' depends on axioms: [propext, Quot.sound]
+'A251Review.gf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A251Review.threshold' depends on axioms: [propext]

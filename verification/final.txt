@@ -1,0 +1,8 @@
+2026-11-29T04:51:10Z
+memory.max: 6442450944;
+memory.swap.max: 0;
+cpu.max: 200000 100000;
+memory.peak: 4558512128;
+memory.events: low 0;high 0;max 0;oom 0;oom_kill 0;oom_group_kill 0;
+cpu.stat: usage_usec 15876138525;user_usec 15179778460;system_usec 696360065;nice_usec 0;core_sched.force_idle_usec 0;nr_periods 158610;nr_throttled 0;throttled_usec 0;nr_bursts 0;burst_usec 0;
+memory.swap.peak: 0;
