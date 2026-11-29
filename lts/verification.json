@@ -1,0 +1,29 @@
+{
+  "proof_sha256": "0fe1a5c3580195effed9de0b3dc6e88cf9b20ad2bb4b4e56e0570c2b2e97fe00",
+  "size_bytes": 522767,
+  "checker_sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "memory_limit_bytes": 6442450944,
+  "swap_enabled": false,
+  "effective_limits": {
+    "run": "run-6991febb801b",
+    "gate_sha256": "d3f9c32b6e360dcb31c07f8f1980977042ceac3ff45449f53dc7980dbafdbc94",
+    "attestation_sha256": "70a02c7684cb3dd595621a686172d89c6b2ec0eab0c5f94475ca0b2ca71ee08a",
+    "samples_sha256": "403e2b6211e55ccde10b4d79d22ff16b6a554feb3a6e0828ac000cdb04894622",
+    "producer_sha256": "cd2a1e6571ab711d687e2f61f5630ed5c6d877c61281a4d245ae4b77aed2092b",
+    "samples": 1517,
+    "max_gap_seconds": 1.01113716798136,
+    "memory_max_bytes": 6442450944,
+    "memory_swap_max_bytes": 0,
+    "memory_swap_peak_bytes": 0,
+    "cpu_count": 2
+  },
+  "measurement": {
+    "checker_exit": 0,
+    "elapsed_seconds": 1516.214894736011,
+    "peak_cgroup_bytes": 6442254336
+  },
+  "verdict": "accepted",
+  "local_only": true,
+  "proof_pr": "https://github.com/lefttosolve2/open-math-agents/pull/81417"
+}
